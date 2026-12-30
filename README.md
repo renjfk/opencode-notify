@@ -5,6 +5,10 @@
 
 # opencode-notify
 
+> [!WARNING]
+> **Archived:** This repository is archived and no longer maintained. Existing
+> releases remain available on npm, and forks are welcome under the MIT license.
+
 Attention notifications plugin for [OpenCode](https://opencode.ai/).
 
 Blinks the Zellij tab, plays a sound, and posts a macOS desktop notification
