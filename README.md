@@ -6,7 +6,8 @@
 # opencode-notify
 
 > [!WARNING]
-> **Archived:** This repository is archived and no longer maintained. Existing
+> **Archived:** I stopped using the OpenCode TUI and migrated to OpenCode
+> Desktop, so this repository is archived and no longer maintained. Existing
 > releases remain available on npm, and forks are welcome under the MIT license.
 
 Attention notifications plugin for [OpenCode](https://opencode.ai/).
@@ -320,7 +321,7 @@ place (unless `"desktop": "keep"`).
   is your publishing token. If your subscribers are not all you, set
   `actionsTokenEnv` to a token from a dedicated **write-only** user (e.g.
   `ntfy user add opencode-actions && ntfy access opencode-actions
-"opencode-notify*" wo`): a leaked actions token can then only publish
+  "opencode-notify*" wo`): a leaked actions token can then only publish
   replies, not read your notifications or publish to anything else.
 - For stronger guarantees, self-host ntfy with
   [`auth-default-access: deny-all`](https://docs.ntfy.sh/config/#access-control)
